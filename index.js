@@ -43,8 +43,16 @@ for (let key in profile) {
 //   console.log("i =  ", i);
 // }
 
-for (let i = 0; i <= 100; i++) {
-  if (i % 2 === 0) {
-    console.log(i);
-  }
-}
+// for (let i = 0; i <= 100; i++) {
+//   if (i % 2 === 0) {
+//     console.log(i);
+//   }
+// }
+
+let guessNum = 25;
+let num;
+do {
+  num = Number(prompt("Enter any number: "));
+} while (num !== guessNum);
+
+console.log("You guessed it right!");
